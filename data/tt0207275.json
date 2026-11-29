@@ -2,53 +2,28 @@
     [
         {
             "episode": 1,
-            "rating": 7.5,
+            "rating": 7.599999904632568,
             "id": "tt1245918"
         },
         {
             "episode": 2,
-            "rating": 7.699999809265137,
-            "id": "tt1245919"
-        },
-        {
-            "episode": 3,
-            "rating": 7.800000190734863,
+            "rating": 8.0,
             "id": "tt1245920"
         },
         {
-            "episode": 4,
-            "rating": 8.0,
-            "id": "tt1245921"
-        },
-        {
-            "episode": 5,
+            "episode": 3,
             "rating": 8.0,
             "id": "tt1245922"
         },
         {
-            "episode": 6,
-            "rating": 7.900000095367432,
-            "id": "tt1245923"
-        },
-        {
-            "episode": 7,
+            "episode": 4,
             "rating": 8.0,
             "id": "tt1245924"
         },
         {
-            "episode": 8,
+            "episode": 5,
             "rating": 8.100000381469727,
-            "id": "tt1245925"
-        },
-        {
-            "episode": 9,
-            "rating": 8.199999809265137,
             "id": "tt1245926"
-        },
-        {
-            "episode": 10,
-            "rating": 8.100000381469727,
-            "id": "tt4960474"
         }
     ]
 ]
