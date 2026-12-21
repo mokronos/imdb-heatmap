@@ -943,26 +943,26 @@
             "episode": 8,
             "rating": 7.599999904632568,
             "id": "tt38287216"
-        },
-        {
-            "episode": 9,
-            "rating": 7.0,
-            "id": "tt39211733"
         }
     ],
     [
         {
             "episode": 1,
+            "rating": 7.0,
+            "id": "tt39211733"
+        },
+        {
+            "episode": 2,
             "rating": 7.599999904632568,
             "id": "tt39212548"
         },
         {
-            "episode": 2,
+            "episode": 3,
             "rating": 6.800000190734863,
             "id": "tt39212628"
         },
         {
-            "episode": 3,
+            "episode": 4,
             "rating": 7.0,
             "id": "tt39212721"
         }
